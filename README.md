@@ -1,6 +1,6 @@
 # California Finance Jobs
 
-**180 open roles at 97 employers** · updated December 22, 2026
+**180 open roles at 97 employers** · updated December 23, 2026
 
 Every open finance role in Los Angeles, San Francisco and the rest of California: investment banking, private equity, asset management, real estate finance and trading.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** PIMCO (10), Marcus & Millichap (8), MUFG (7), Houlihan Lokey (6), Financial Technology Partners (6), Goldman Sachs (5), JPMorgan Chase (4), Ares Management (4)
 
-**29 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs).
+**23 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs).
 
@@ -52,12 +52,12 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Investment Banking Senior Analyst / Business Services | Los Angeles | 1+ yr | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
 | *Members only* | CRE Relationship Manager - Director | Los Angeles | 10+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
 | *Members only* | Sr. Financial Land Analyst | Costa Mesa | 4+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
-| *Members only* | Analyst, Equity Research - Growth Investing | Newport Beach | 2+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
-| *Members only* | Principal, Venture Capital Investing | Palo Alto | 7+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
-| *Members only* | Associate, Next Gen Compute Investing | San Francisco | None required | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
-| *Members only* | Sr. Associate, Private Equity Buyout Investing | El Segundo | 4+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
-| *Members only* | Assistant Vice President, Technology & Consumer-Americas | San Franciso | 4+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
-| *Members only* | Partner, AI & Growth Investments | San Francisco | 7+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
+| Strategic Global Advisors, LLC (via Growth Equity Interview Guide) | Analyst, Equity Research - Growth Investing | Newport Beach | 2+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/strategic-global-advisors-llc-via-growth-analyst-equity-research-growth-investing-5fd0c47?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
+| Noah Holdings (via Growth Equity Interview Guide) | Principal, Venture Capital Investing | Palo Alto | 7+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/noah-holdings-via-growth-equity-intervie-principal-venture-capital-investing-0241cc2?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
+| South Park Commons (via Growth Equity Interview Guide) | Associate, Next Gen Compute Investing | San Francisco | None required | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/south-park-commons-via-growth-equity-int-associate-next-gen-compute-investing-2ac6766?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
+| Century Park Capital Partners (via Growth Equity Interview Guide) | Sr. Associate, Private Equity Buyout Investing | El Segundo | 4+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/century-park-capital-partners-via-growth-sr-associate-private-equity-buyout-investing-18b7827?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
+| Temasek (via Growth Equity Interview Guide) | Assistant Vice President, Technology & Consumer-Americas | San Franciso | 4+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/temasek-via-growth-equity-interview-guid-assistant-vice-president-technology-consumer-americas-a495705?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
+| InvestX Capital (via Growth Equity Interview Guide) | Partner, AI & Growth Investments | San Francisco | 7+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/investx-capital-via-growth-equity-interv-partner-ai-growth-investments-54be8dd?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
 | Mega-Cap Private Equity Firm (via Charles Aris) | Associate | New York Or Menlo Park | 2+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/mega-cap-private-equity-firm-via-charles-associate-4356fa5?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
 | Middle-Market Private Equity Firm (via Charles Aris) | Associate, Portfolio Operations | Burlingame | 2+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/middle-market-private-equity-firm-via-ch-associate-portfolio-operations-013dd74?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
 | [Ascension Search Partners](https://www.bellavego.com/firms/ascension-search-partners?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) | Controller | Van Nuys | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ascension-search-partners-controller-ba4d667?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs) |
