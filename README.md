@@ -4,6 +4,8 @@ Finance roles in Los Angeles, San Francisco and the rest of California: investme
 
 **224 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (36)](#first-jobs-0-2-years-36) · [Internships and summer programs (86)](#internships-and-summer-programs-86) · [2-5 years (69)](#2-5-years-69) · [6+ years and senior titles (33)](#6-years-and-senior-titles-33) · [New in the last 3 days (5)](#new-in-the-last-3-days-5)
 
 **Closing in the next 7 days (4 jobs)**
@@ -21,9 +23,9 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (36
 - [International Equities Investment Analyst](https://www.bellavego.com/jobs/bailard-international-equities-investment-analyst-b2f30e8?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Bailard · San Francisco, CA · posted Dec 24
 - [EIC CM Investment Sales Intern](https://www.bellavego.com/jobs/cushman-wakefield-eic-cm-investment-sales-intern-12f6d5a?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Cushman & Wakefield · Los Angeles, CA · posted Dec 23
 
-**Members can open 5 newer jobs now** (internships and summer programs: 1; 2-5 years: 2; 6+ years and senior titles: 2), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-5). 7-day trial, card needed, then $17 a month.
+**A free account opens 5 newer jobs now** (internships and summer programs: 1; 2-5 years: 2; 6+ years and senior titles: 2), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-5). Sign in with Google, no card.
 
-**Closest lists:** [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [San Francisco Finance Jobs](https://github.com/bellavego/san-francisco-finance-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+**Closest lists:** [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california) · [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [San Francisco Finance Jobs](https://github.com/bellavego/san-francisco-finance-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **238 open postings from 132 employers on our board** (229 different jobs; some are posted once per office).
 
@@ -290,15 +292,15 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## New in the last 3 days (5)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Summer Internship - Asset Management | San Mateo, CA | Internship | [Opens Dec 31](https://www.bellavego.com/real-estate/internships?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=d278d0c&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
-| Associate, Multi-Asset Portfolio Manager | San Francisco, CA | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=3de2c1d&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
-| Analyst, Multifamily Asset Management | San Francisco, CA | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=1666b6f&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
-| Director, Institutional Sales - Defined Benefit / Defined Contribution Plans | San Francisco, CA | 10+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=de651a0&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
-| Institutional Account Executive, VP II - Investment Management | Sacramento, CA | 8+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=14bbab4&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
+| Summer Internship - Asset Management | San Mateo, CA | Internship | [Opens Dec 31](https://www.bellavego.com/real-estate/internships?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d278d0c&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
+| Associate, Multi-Asset Portfolio Manager | San Francisco, CA | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3de2c1d&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
+| Analyst, Multifamily Asset Management | San Francisco, CA | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=1666b6f&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
+| Director, Institutional Sales - Defined Benefit / Defined Contribution Plans | San Francisco, CA | 10+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=de651a0&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
+| Institutional Account Executive, VP II - Investment Management | Sacramento, CA | 8+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=14bbab4&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -312,7 +314,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
