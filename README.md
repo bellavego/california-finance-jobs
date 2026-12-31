@@ -2,28 +2,26 @@
 
 Finance roles in Los Angeles, San Francisco and the rest of California: investment banking, private equity, asset management, real estate finance and trading.
 
-**227 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-search).
+**227 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (36)](#first-jobs-0-2-years-36) · [Internships and summer programs (87)](#internships-and-summer-programs-87) · [2-5 years (69)](#2-5-years-69) · [6+ years and senior titles (35)](#6-years-and-senior-titles-35) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
 **Closing in the next 7 days (4 jobs)**
 
-- **Dec 31** · [Campus Recruiting - 2028 Investment Banking Summer Analyst - San Francisco, CA](https://www.bellavego.com/jobs/piper-sandler-campus-recruiting-2028-investment-banking-summer-analyst-san-francisco-6637928?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-closing) · Piper Sandler · San Francisco, CA
-- **Jan 2** · [2028 M&A Summer Analyst / San Francisco](https://www.bellavego.com/jobs/harris-williams-2028-m-a-summer-analyst-san-francisco-b968bc7?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-closing) · Harris Williams · San Francisco, CA +1
-- **Jan 3** · [San Francisco - Technology Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-san-francisco-technology-summer-2028-internship-investment-banking-20642b7?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-closing) · BMO Capital Markets · San Francisco, CA · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.closing-more)
+- **Dec 31** · [Campus Recruiting - 2028 Investment Banking Summer Analyst - San Francisco, CA](https://www.bellavego.com/jobs/piper-sandler-campus-recruiting-2028-investment-banking-summer-analyst-san-francisco-6637928?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-closing) · Piper Sandler · San Francisco, CA · Summer 2028 · $110K yearly rate
+- **Jan 2** · [2028 M&A Summer Analyst / San Francisco](https://www.bellavego.com/jobs/harris-williams-2028-m-a-summer-analyst-san-francisco-b968bc7?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-closing) · Harris Williams · San Francisco, CA +1 · Summer 2028 · $110K yearly rate
+- **Jan 3** · [San Francisco - Technology Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-san-francisco-technology-summer-2028-internship-investment-banking-20642b7?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-closing) · BMO Capital Markets · San Francisco, CA · Summer 2028 · $110K yearly rate · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
 
-**Newest free jobs**
+Jump to: [First jobs, 0-2 years (36)](#first-jobs-0-2-years-36) · [Internships and summer programs (87)](#internships-and-summer-programs-87) · [2-5 years (69)](#2-5-years-69) · [6+ years and senior titles (35)](#6-years-and-senior-titles-35) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
-- [Prometheus Summer Internship - Asset Management](https://www.bellavego.com/jobs/prometheus-real-estate-group-prometheus-summer-internship-asset-management-d278d0c?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Prometheus Real Estate Group · San Mateo, CA · posted Dec 28
-- [Intern, Logistics](https://www.bellavego.com/jobs/brookfield-properties-intern-logistics-a316859?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Brookfield Properties · Los Angeles, CA · posted Dec 26
-- [Analyst, Diligence (Fall 2027)](https://www.bellavego.com/jobs/k1-investment-management-analyst-diligence-fall-2027-908ba8f?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · K1 Investment Management · Manhattan Beach, CA · posted Dec 26
-- [Summer Internship Program 2027](https://www.bellavego.com/jobs/makena-capital-management-summer-internship-program-2027-13faf30?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Makena Capital Management · Menlo Park, CA · posted Dec 26
-- [International Equities Investment Analyst](https://www.bellavego.com/jobs/bailard-international-equities-investment-analyst-b2f30e8?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Bailard · San Francisco, CA · posted Dec 24
+**Recent free jobs**
 
-**A free account opens 2 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
+- [Prometheus Summer Internship - Asset Management](https://www.bellavego.com/jobs/prometheus-real-estate-group-prometheus-summer-internship-asset-management-d278d0c?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Prometheus Real Estate Group · San Mateo, CA · Internship · $55K yearly rate · posted Dec 28
+- [Analyst, Diligence (Fall 2027)](https://www.bellavego.com/jobs/k1-investment-management-analyst-diligence-fall-2027-908ba8f?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · K1 Investment Management · Manhattan Beach, CA · Class of 2027 · $95K a year · posted Dec 26
+- [Investment Analyst Opportunistic Credit](https://www.bellavego.com/jobs/pimco-investment-analyst-opportunistic-credit-7bbec0b?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · PIMCO · Newport Beach, CA · 2+ yrs · $135K-$240K a year · posted Dec 24
+- [International Equities Investment Analyst](https://www.bellavego.com/jobs/bailard-international-equities-investment-analyst-b2f30e8?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Bailard · San Francisco, CA · 0-2 yrs (est.) · posted Dec 24
+- [Technology & Media Investment Banking, Associate, LA, Global Advisory](https://www.bellavego.com/jobs/rothschild-technology-media-investment-banking-associate-la-global-advisory-8793a6b?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Rothschild · Los Angeles, CA · 3+ yrs · $175K-$225K a year · posted Dec 23
 
 **Closest lists:** [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california) · [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [San Francisco Finance Jobs](https://github.com/bellavego/san-francisco-finance-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -31,7 +29,7 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (36
 
 **Employers with the most open roles:** PIMCO (11), Financial Technology Partners (7), Houlihan Lokey (6), JLL (6), MUFG (6), Goldman Sachs (5). 147 postings state pay and 14 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -333,4 +331,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/california-finance-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/california-finance-jobs/issues/new).
