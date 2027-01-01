@@ -2,7 +2,7 @@
 
 Finance roles in Los Angeles, San Francisco and the rest of California: investment banking, private equity, asset management, real estate finance and trading.
 
-**288 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-search).
+**288 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/california?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 10 newest roles here now ([titles](#new-in-the-last-3-days-10)).
 
@@ -24,12 +24,6 @@ Jump to: [First jobs, 0-2 years (45)](#first-jobs-0-2-years-45) · [Internships 
 - [Client Service Senior Associate](https://www.bellavego.com/jobs/bbr-partners-client-service-senior-associate-c8acb26?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · BBR Partners · San Francisco, CA · 5+ yrs · $100K-$110K a year · posted Dec 24
 
 **Closest lists:** [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california) · [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [San Francisco Finance Jobs](https://github.com/bellavego/san-francisco-finance-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
-
-**314 open postings from 154 employers on our board** (298 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** JPMorgan Chase (11), PIMCO (11), US Bank (8), Bank of America (7), Financial Technology Partners (7), Goldman Sachs (6). 186 postings state pay and 14 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -368,6 +362,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Service Associate | Walnut Creek, CA | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d4d602f&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
 | Private Wealth Management Portfolio Manager | Beverly Hills, CA +1 | 10+ yrs | [Opens Jan 3](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=aa13205&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
 | Credit Officer II - Registered - Global Wealth & Investment Management - Securities Based Lending Specialist | Los Angeles, CA | 8+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=1bd1091&utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.locked-trial) |
+
+## This list in numbers
+
+**314 open postings from 154 employers on our board** (298 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** JPMorgan Chase (11), PIMCO (11), US Bank (8), Bank of America (7), Financial Technology Partners (7), Goldman Sachs (6). 186 postings state pay and 14 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
