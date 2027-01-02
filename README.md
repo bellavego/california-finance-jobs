@@ -11,8 +11,10 @@ Finance roles in Los Angeles, San Francisco and the rest of California: investme
 - [Investment Strategist I](https://www.bellavego.com/jobs/mercer-advisors-investment-strategist-i-37cf7f3?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Mercer Advisors · California +3 · 0-2 yrs (est.) · $162K-$190K a year · posted Dec 29
 - [Analyst, Diligence (Fall 2027)](https://www.bellavego.com/jobs/k1-investment-management-analyst-diligence-fall-2027-908ba8f?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · K1 Investment Management · Manhattan Beach, CA · Class of 2027 · $95K a year · posted Dec 26
 - [Prometheus Summer Internship - Asset Management](https://www.bellavego.com/jobs/prometheus-real-estate-group-prometheus-summer-internship-asset-management-d278d0c?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Prometheus Real Estate Group · San Mateo, CA · Internship · $55K yearly rate · posted Dec 28
-- [Associate, Multi-Asset Portfolio Manager -](https://www.bellavego.com/jobs/blackrock-associate-multi-asset-portfolio-manager-3de2c1d?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · BlackRock · San Francisco, CA · 5+ yrs (est.) · $155K a year · posted Dec 29
 - [Analyst, Multifamily Asset Management](https://www.bellavego.com/jobs/tishman-speyer-analyst-multifamily-asset-management-1666b6f?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Tishman Speyer · San Francisco, CA · 2+ yrs · $100K-$115K a year · posted Dec 29
+- [Service Associate](https://www.bellavego.com/jobs/allworth-financial-service-associate-d4d602f?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.top-free) · Allworth Financial · Walnut Creek, CA · 2+ yrs · $73K a year · posted Dec 29
+
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships-california). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-finance-internships-california). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Closing in the next 7 days (7 jobs)**
 
@@ -392,6 +394,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=california-finance-jobs&utm_content=california-finance-jobs.answers).
 
